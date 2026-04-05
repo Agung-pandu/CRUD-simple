@@ -7,7 +7,6 @@ if (!isset($_GET['id'])) {
 
 $id = $_GET['id'];
 
-// Ambil data nilai
 $data = mysqli_fetch_array(mysqli_query($koneksi, "SELECT * FROM nilai WHERE mahasiswa_id=$id"));
 ?>
 

@@ -6,7 +6,6 @@
     <title>Dashboard</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- ICON -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
 </head>
 <body style="background-color:#f5f6fa;">
@@ -25,7 +24,6 @@
 
     <div class="row">
 
-        <!-- Mahasiswa -->
         <div class="col-md-4">
             <div class="card text-white bg-primary shadow-lg border-0 rounded-4">
                 <div class="card-body">
@@ -35,7 +33,6 @@
             </div>
         </div>
 
-        <!-- Nilai -->
         <div class="col-md-4">
             <div class="card text-white bg-success shadow-lg border-0 rounded-4">
                 <div class="card-body">
@@ -45,7 +42,6 @@
             </div>
         </div>
 
-        <!-- Rata-rata -->
         <div class="col-md-4">
             <div class="card text-white bg-warning shadow-lg border-0 rounded-4">
                 <div class="card-body">
@@ -67,7 +63,6 @@
 
     </div>
 
-    <!-- Tambahan Info -->
     <div class="card mt-4 p-4 shadow rounded-4">
         <h5>📌 Informasi Sistem</h5>
         <p>

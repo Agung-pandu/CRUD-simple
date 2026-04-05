@@ -7,10 +7,8 @@ if (!isset($_GET['id'])) {
 
 $id = $_GET['id'];
 
-// Ambil data mahasiswa
 $mhs = mysqli_fetch_array(mysqli_query($koneksi, "SELECT * FROM mahasiswa WHERE id=$id"));
 
-// Cek apakah sudah ada nilai
 $cek = mysqli_num_rows(mysqli_query($koneksi, "SELECT * FROM nilai WHERE mahasiswa_id=$id"));
 ?>
 

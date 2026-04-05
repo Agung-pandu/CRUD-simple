@@ -65,7 +65,7 @@ if (isset($_POST['update'])) {
     $nama = $_POST['nama'];
     $jurusan = $_POST['jurusan'];
 
-    mysqli_query($conn, "UPDATE mahasiswa SET 
+    mysqli_query($koneksi, "UPDATE mahasiswa SET 
         nim='$nim',
         nama='$nama',
         jurusan='$jurusan'
